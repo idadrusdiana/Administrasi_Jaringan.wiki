@@ -14,34 +14,34 @@
 
 4. Konsep dan prinsip kerja Proxy Server
    Proxy merupakan pihak ketiga yang berdiri ditengah-tengah antara kedua pihak yang saling berhubungan dan berfungsi 
-   sebagai perantara.
-   * Konsep Proxy Server
+   sebagai perantara. <br/>
+   * Konsep Proxy Server <br/>
      a. Konsep dasar, pengguna tidak langsung berhubungan dengan jaringan luar atau internet, tetapi harus melewati suatu 
-        gateway, yang bertindak sebagai batas antara jaringan lokal dan jaringan luar.
+        gateway, yang bertindak sebagai batas antara jaringan lokal dan jaringan luar. <br/>
      b. Gateway ini sangat penting, karena jaringan lokal harus dapat dilindungi dengan baik dari bahaya yang mungkin 
         berasal dari internet, dan hal tersebut akan sulit dilakukan bila tidak ada garis batas yang jelas jaringan lokal 
-        dan internet.
+        dan internet.<br/>
      c. Gateway juga bertindak sebagai titik dimana sejumlah koneksi dari pengguna lokal akan terhubung kepadanya, dan 
-        suatu koneksi ke jaringan luar juga terhubung kepadanya.
+        suatu koneksi ke jaringan luar juga terhubung kepadanya.<br/>
      d. Dengan demikian, koneksi dari jaringan lokal ke internet akan menggunakan sambungan yang dimiliki oleh gateway 
-        secara bersama-sama (connection sharing).
+        secara bersama-sama (connection sharing). <br/>
      e. Dalam hal ini, gateway adalah juga sebagai proxy server, karena menyediakan layanan sebagai  perantara antara 
-        jaringan lokal dan jaringan luar atau internet
+        jaringan lokal dan jaringan luar atau internet. <br/>
 
-   * Prinsip Kerja Proxy Server
+   * Prinsip Kerja Proxy Server ,<br/>
      a. Pengguna benar-benar tidak mengetahui tentang keberadaan proxy ini, dan apapun konfigurasi pada sisi pengguna, 
         selama proxy server ini berada pada jalur jaringan yang pasti dilalui oleh pengguna untuk menuju ke internet, maka 
-        pengguna pasti dengan sendirinya akan “menggunakan”  proxy/cache ini.
+        pengguna pasti dengan sendirinya akan “menggunakan”  proxy/cache ini.<br/>
      b. Cara membuat transparent proxy adalah dengan membelokkan arah (redirecting) dari paket-paket untuk suatu aplikasi 
-        tertentu, dengan menggunakan satu atau lebih aturan pada firewall/router.
+        tertentu, dengan menggunakan satu atau lebih aturan pada firewall/router.<br/>
      c. Prinsipnya setiap aplikasi berbasis TCP akan menggunakan salah satu port yang tersedia, dan firewall membelokkan 
-        paket yang menuju ke port layanan tertentu, ke arah port dari proxy yang bersesuaian.
+        paket yang menuju ke port layanan tertentu, ke arah port dari proxy yang bersesuaian.<br/>
      d. Sebagai Contoh : Pada saat klient membuka hubungan HTTP (port 80) dengan suatu web server, firewall pada router 
-        yang menerima segera mengenali bahwa ada paket data yang berasal dari klien dengan nomor port 80.
-     e. Misal kita juga mempunyai satu HTTP proxy server yang berjalan pada port 3130.
+        yang menerima segera mengenali bahwa ada paket data yang berasal dari klien dengan nomor port 80.<br/>
+     e. Misal kita juga mempunyai satu HTTP proxy server yang berjalan pada port 3130.<br/>
      f. Pada Firewall router kita buat satu aturan yang menyatakan bahwa setiap paket yang datang dari jaringan lokal 
         menuju ke port 80 harus dibelokkan ke arah alamat HTTP proxy server port 3130. Akibatnya, semua permintaan web dari 
-        pengguna akan masuk dan diwakili oleh HTTP proxy server diatas.
+        pengguna akan masuk dan diwakili oleh HTTP proxy server diatas.<br/>
 
 7. Installasi dan Konfigurasi Proxy Server
 8. Testing Proxy Server
