@@ -1,4 +1,4 @@
-1. Prinsip  Kerja DNS
+1. Prinsip  Kerja DNS <br/>
    DNS resolver melakukan pencarian alamat host pada file HOSTS. Jika alamat host yang dicari sudah ditemukan dan 
    diberikan, maka proses selesai.DNS resolver melakukan pencarian pada data cache yang sudah dibuat oleh resolver untuk 
    menyimpan hasil permintaan sebelumnya. Bila ada, kemudian disimpan dalam data cache lalu hasilnya diberikan dan 
