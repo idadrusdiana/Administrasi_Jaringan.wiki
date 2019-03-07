@@ -12,5 +12,7 @@
       Telnet kepanjangan dari Telecommunications network protocol. Telnet memungkinkan kita untuk menghubungkan “terminal” 
       kita dengan host remote yang berada di luar jaringan.<br/>
    e. FTP <br/>
+      Telnet adalah suatu protokol client-server yang bisa memberikan akses remote (jarak jauh) untuk login komputer 
+      tertentu dalam sebuah jaringan.<br/> 
 2. Installasi Tools <br/>
 3. Updating Installasi dan Pemeriksaan Service <br/>
