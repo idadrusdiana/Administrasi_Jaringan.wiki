@@ -1,4 +1,4 @@
-1. Prinsip  Kerja DNS <br/>
+# **1. Prinsip  Kerja DNS <br/>**
    DNS resolver melakukan pencarian alamat host pada file HOSTS. Jika alamat host yang dicari sudah ditemukan dan 
    diberikan, maka proses selesai.DNS resolver melakukan pencarian pada data cache yang sudah dibuat oleh resolver untuk 
    menyimpan hasil permintaan sebelumnya. Bila ada, kemudian disimpan dalam data cache lalu hasilnya diberikan dan 
@@ -8,11 +8,11 @@
    pencarian dilakukan dengan menghubungi server DNS lain yang masih terkait dengan server yang dimaksud. Jika sudah 
    ditemukan kemudian disimpan dalam cache lalu hasilnya diberikan ke client (melalui web browser).
 
-2. Instalasi dan konfigurasi DNS Server
+# **2. Instalasi dan konfigurasi DNS Server <br/>**
 
-3. Testing DNS Server
+# **3. Testing DNS Server** 
 
-4. Konsep dan prinsip kerja Proxy Server
+# **4. Konsep dan prinsip kerja Proxy Server**
    Proxy merupakan pihak ketiga yang berdiri ditengah-tengah antara kedua pihak yang saling berhubungan dan berfungsi 
    sebagai perantara. <br/>
    * Konsep Proxy Server <br/>
@@ -43,5 +43,5 @@
         menuju ke port 80 harus dibelokkan ke arah alamat HTTP proxy server port 3130. Akibatnya, semua permintaan web dari 
         pengguna akan masuk dan diwakili oleh HTTP proxy server diatas.<br/>
 
-7. Installasi dan Konfigurasi Proxy Server
-8. Testing Proxy Server
+# **5. Installasi dan Konfigurasi Proxy Server**
+# **6. Testing Proxy Server**
