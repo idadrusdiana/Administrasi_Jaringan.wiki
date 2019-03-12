@@ -14,6 +14,17 @@
 2. Contoh-contoh Remote Connection
 3. Instalasi dan Konfigurasi FTP Server
 4. Testing Telnet
-5. Konsep SSH dan SFTP
+5. Konsep SSH dan SFTP <br>
+   a. konsep SSH <br>
+      SSH adalah aplikasi pengganti remote login seperti telnet, rsh, dan rlogin, yang jauh lebih aman. Dikembangkan pertamakali oleh OpenBSD project dan kemudian versi rilis p (port) di-manage oleh team porting ke sistem operasi lainnya, termasuk sistem operasi Linux. Fungsi utama aplikasi ini adalah untuk mengakses mesin secara remote. Bentuk akses remote yang bisa diperoleh adalah akses pada mode teks maupun mode grafis/X apabila konfigurasinya mengijinkan. scp yang merupakan anggota keluarga ssh adalah aplikasi pengganti rcp yang aman, keluarga lainnya adalah sftp yang dapat digunakan sebagai pengganti ftp.
+Dengan SSH, semua percakapan antara server dan klien di-enkripsi. Artinya, apabila percakapan tersebut disadap, penyadap tidak mungkin memahami isinya. Bayangkan seandainya Anda sedang melakukan maintenance server dari jauh, tentunya dengan account yang punya hak khusus, tanpa setahu Anda, account dan password tersebut disadap orang lain, kemudian server Anda diobrak-abrik setelahnya.
+   * SSH(Secure Shell) merupakan salah satu cara untuk log-in(masuk) ke komputer multi-user.
+   * SSH : digunakan untuk menghubungkan Windows->Unix atau Unix->Unix tidak digunakan untuk Windows->Windows.
+   * SSH dirancang dengan protokol yang aman.
+   * SSH bisa dilakukan dengan memanggil aplikasi misal: PuTTY.
+   * SSH SERVER menggunakan Port 22.
+
+   b. Konsep SFTP
+
 6. Instalasi dan Konfigurasi SSH dan SFTP
 7. Testing SSH dan SFTP
