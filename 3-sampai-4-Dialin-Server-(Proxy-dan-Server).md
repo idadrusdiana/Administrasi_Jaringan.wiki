@@ -8,11 +8,19 @@
    pencarian dilakukan dengan menghubungi server DNS lain yang masih terkait dengan server yang dimaksud. Jika sudah 
    ditemukan kemudian disimpan dalam cache lalu hasilnya diberikan ke client (melalui web browser).
 
-# **2. Instalasi dan konfigurasi DNS Server <br/>**
-    1. Install aplikasi Bind9 <br/>
-       Pertama masukklah sebagai root lalu install aplikasi bind9.<br/>
+# **2. Instalasi dan konfigurasi DNS Server**
+       1.Install aplikasi Bind9
+         Pertama masukklah sebagai root lalu install aplikasi bind9.
+![image](https://user-images.githubusercontent.com/43745124/54188949-5d97b880-44e3-11e9-99b8-63c01ec10609.png) <br/>
+Aplikasi bind9 dibutuhkan untuk menkonfigurasi DNS.
+        
+      2. Mengubah alamat IP <br/>
+        Ketikkan Command berikut pada terminal : nano /etc/network/interfaces <br/>
 
-# **3. Testing DNS Server** 
+![image](https://user-images.githubusercontent.com/43745124/54189804-22968480-44e5-11e9-9b69-fb42bd37bc2e.png)
+
+# **3. Testing DNS Server**
+
 
 # **4. Konsep dan prinsip kerja Proxy Server**
    Proxy merupakan pihak ketiga yang berdiri ditengah-tengah antara kedua pihak yang saling berhubungan dan berfungsi 
