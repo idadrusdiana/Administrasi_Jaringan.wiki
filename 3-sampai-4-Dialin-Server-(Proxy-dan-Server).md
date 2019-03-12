@@ -9,6 +9,8 @@
    ditemukan kemudian disimpan dalam cache lalu hasilnya diberikan ke client (melalui web browser).
 
 # **2. Instalasi dan konfigurasi DNS Server <br/>**
+    1. Install aplikasi Bind9 <br/>
+       Pertama masukklah sebagai root lalu install aplikasi bind9.<br/>
 
 # **3. Testing DNS Server** 
 
